@@ -18,7 +18,7 @@ I study large language models, scalable communication for AI systems, and the se
   📝 0 issues &nbsp;|&nbsp;
   👀 0 reviews &nbsp;|&nbsp;
   🔥 0d best streak
-  &nbsp;|&nbsp;                                &nbsp;|&nbsp; <i>updated 2026-12-23</i></sub>
+  &nbsp;|&nbsp;                                &nbsp;|&nbsp; <i>updated 2026-12-24</i></sub>
 </p>
 <!-- commit-stats-end -->
 
